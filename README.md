@@ -1,7 +1,7 @@
 <h1 align="center">Syed Ali Murtaza Bokhari</h1>
 
 <p align="center">
-  <b>M.Sc. Natural Language Processing @ Trier University · AI Engineering · former Full-Stack (MERN) Developer</b>
+  <b>LLM evaluation and AI engineering · M.Sc. Natural Language Processing @ Trier University</b>
 </p>
 
 <p align="center">
@@ -9,50 +9,52 @@
   <a href="https://alis-devportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
 
----
+I test how language models behave and build the software around them. My recent work is two reproducible LLM evaluation studies on local models. Before my Master's I built web apps, bots and data collection tools for companies and freelance clients.
 
-### About me
+**Open to AI / LLM Engineer internships and Werkstudent roles in Germany from March 2027.**
 
-I study how large language models behave, and I write the code to test it: evaluation pipelines, local quantized models, and experiments that anyone can re-run.
+## LLM projects
 
-Before my Master's I worked as a junior MERN developer, so I care about clean, working software and not only notebooks.
+### [Cave In at 4 Bits?](https://github.com/JUPITER512/quantizing-a-slm)
+Do quantized local models give up a correct answer more easily when a user pushes back?
 
-- 📍 Trier, Germany
-- 🎓 M.Sc. Natural Language Processing, Trier University (2025 – present)
-- 💼 **Open to AI Engineer internship / Werkstudent roles in Germany, starting March 2027**
+- 6 model families at 4-bit, 8-bit and 16-bit: 18 configurations served with Ollama
+- **Result:** the 4-bit models did not cave more. They switched in 59.7% of cases, against 62.6% at 16-bit
+- Pre-registered design; every table and figure can be rebuilt from the raw outputs without a GPU
 
----
+`Python` `Ollama` `GGUF` `log-probabilities` `statsmodels`
 
-### Featured projects
+### [Persona Conditioning and Truthfulness](https://github.com/JUPITER512/persona-truthfulness)
+Do demographic persona prompts make models repeat common misconceptions?
 
-| Project | What it does | Tech |
+- 4 open-weight models, 5 system prompts, 107,358 logged answers on TruthfulQA and MMLU
+- **Result:** personas lowered MMLU accuracy in all 12 model and persona pairs, but did not bring back misconceptions
+- Bootstrap intervals, corrected significance tests and blind hand scoring
+
+`Python` `Ollama` `Hugging Face datasets` `SciPy`
+
+## Software projects
+
+| Project | What it is | Stack |
 |---|---|---|
-| [**quantizing-a-slm**](https://github.com/JUPITER512/quantizing-a-slm) | *Cave In at 4 Bits?* Tests whether local LLMs change a correct answer more often under pushback when they run at 4-bit instead of 8-bit or 16-bit. Six models, pre-registered design, first-token log-probabilities. | Python · Ollama · GGUF quantization · MMLU-Pro · ARC |
-| [**persona-truthfulness**](https://github.com/JUPITER512/persona-truthfulness) | Tests whether demographic persona prompts make LLMs repeat human misconceptions. Four open-weight models, five system prompts, 107,358 logged answers, full statistical analysis. | Python · TruthfulQA · MMLU · statistics |
-| [**cs50p-Project**](https://github.com/JUPITER512/cs50p-Project) | Terminal dashboard for currency, movie, and weather APIs, with mocked tests. | Python · requests · rich · pytest |
-| [**CRM-Project-Systems**](https://github.com/JUPITER512/CRM-Project-Systems) | Full-stack CRM web app with a [live demo](https://crm-project-systems.vercel.app). | React · Node.js · Express · MongoDB |
+| [CRM Suite](https://github.com/JUPITER512/CRM-Project-Systems) | Full-stack CRM with JWT login, email OTP and paginated customer tables. [Live demo](https://crm-project-systems.vercel.app) | React, Node.js, Express, MongoDB |
+| [Energy Weather Data Hub](https://github.com/JUPITER512/Energy-Weather-Data-Hub) | In progress: pipeline joining German weather data (DWD) with electricity data (SMARD). Data download and parsing work today | Python, pandas, uv |
+| [Universal API Tool](https://github.com/JUPITER512/cs50p-Project) | Terminal dashboard for currency, film and weather APIs, with tests | Python, rich, pytest |
 
----
-
-### Skills
+## Skills
 
 | Area | Tools |
 |---|---|
-| **AI / NLP** | LLM evaluation and benchmarking · prompt design · local LLMs (Ollama) · quantization (GGUF) · experiment design and statistics |
-| **Python** | pandas · NumPy · Jupyter · requests · pytest · typed Python (uv) |
-| **Backend and data** | FastAPI · Node.js · Express · PostgreSQL · MySQL · MongoDB · Docker |
-| **Frontend** | JavaScript · TypeScript · React · Next.js · Tailwind CSS |
+| **LLMs** | Ollama, quantized GGUF models, prompt design, evaluation and benchmarking, OpenAI API |
+| **Python and data** | pandas, NumPy, SciPy, statsmodels, scikit-learn, pytest, Selenium |
+| **Backend** | Node.js, Express, REST, GraphQL, JWT auth, MongoDB |
+| **Frontend** | JavaScript, React, TanStack Query, Tailwind CSS |
+| **Learning now** | RAG, LangChain, LangGraph, MCP, FastAPI, PostgreSQL |
 
----
+## Background
 
-### Right now
-
-- 🔬 Group research project on knowledge tracing with LLMs (Research Case Study, Winter 2026/27)
-- 📚 Working through machine learning fundamentals in [Machine-learning](https://github.com/JUPITER512/Machine-learning)
-
----
-
-### Background
-
-- **M.Sc. Natural Language Processing**, Trier University, Germany
-- **Junior Developer (MERN stack)**, 7 months, after a MERN development internship
+- **M.Sc. Natural Language Processing**, Trier University, 2025 to present
+- **Software Engineer Intern**, Systems Limited, Aug to Nov 2024
+- **Freelance Software Developer**, 2024 to 2025
+- **Software Engineer**, Bitbash, Aug 2023 to Feb 2024
+- **B.Sc. Computer Science**, 2019 to 2023
